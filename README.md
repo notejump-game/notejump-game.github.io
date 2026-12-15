@@ -1,1 +1,1 @@
-# note-jump-game.github.io
+# notejump-game.github.io
